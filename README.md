@@ -16,13 +16,15 @@ Para consultar resultados municipais, metas da PAS e contratos, acesse o [painel
 | consulta.html / consulta.css / app.js | Ambiente de consulta |
 | theme.css / theme.js | Temas compartilhados |
 | novidades-5-6.html | Referência complementar |
-| data/regras-aps-2026.json | Fonte canônica de regras |
-| data/regras.js | Base gerada para navegador |
+| [data/regras-aps-2026.json](data/regras-aps-2026.json) | Base editável de critérios do PEC, com códigos, janelas e referências por regra |
+| [tools/gerar-base.py](tools/gerar-base.py) | Gera [data/regras.js](data/regras.js) a partir da base editável |
 | tests/ | Validação automatizada |
 | docs/ | Roadmap, revisão documental, especificação e referências |
 | AGENTS.md | Regras para colaboradores e agentes |
 
 Os CSS legados sem dependência nas três páginas atuais foram removidos; permanecem disponíveis no histórico do Git. A branch do piloto autenticado não integra a versão pública.
+
+Para revisar um critério, consulte a [revisão das fontes](docs/REVISAO-FONTES-2026-11-02.md) e as [referências de qualidade](docs/REFERENCIAS-E-QUALIDADE.md). O [roteiro de verificação](tests/QA.md) cobre a consulta no navegador.
 
 ## Desenvolvimento local
 ```sh
