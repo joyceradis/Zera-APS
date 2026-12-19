@@ -1,0 +1,27 @@
+{
+  "versao": "1.0.0",
+  "revisao_documental": "2026-12-18",
+  "horizonte": "2027",
+  "escopo": "Planejamento de produto para o componente III de qualidade eSF/eAP. Não utilizado no atendimento, na apuração ou no cálculo de repasse.",
+  "fonte_pesos": {
+    "documento": "Nota Técnica nº 8/2026-DEAPS/SAPS/MS",
+    "sei": "0055690090",
+    "secao": "4.3.1, Quadro 2",
+    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-8-2026-deaps-saps-ms.pdf"
+  },
+  "fonte_transicao": {
+    "documento": "Portaria GM/MS nº 10.994/2026",
+    "secao": "Art. 1º, nova redação do art. 3º, § 6º da Portaria 3.493/2024",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10994_14_05_2026.html"
+  },
+  "fonte_fichas": "https://www.gov.br/saude/pt-br/composicao/saps/publicacoes/fichas-tecnicas/equipe-de-atencao-primaria-e-saude-da-familia",
+  "indicadores": [
+    {"id": "C1", "tema": "Acesso à APS", "peso_oficial": 1, "cobertura": "nao_coberto", "proxima_entrega": "especificar_apos_C2"},
+    {"id": "C2", "tema": "Desenvolvimento infantil", "peso_oficial": 2, "cobertura": "nao_coberto", "proxima_entrega": "primeira_lacuna_apos_P0"},
+    {"id": "C3", "tema": "Gestação e puerpério", "peso_oficial": 2, "cobertura": "documental", "proxima_entrega": "homologacao_P0"},
+    {"id": "C4", "tema": "Diabetes", "peso_oficial": 1, "cobertura": "documental", "proxima_entrega": "homologacao_P0"},
+    {"id": "C5", "tema": "Hipertensão", "peso_oficial": 1, "cobertura": "documental", "proxima_entrega": "homologacao_P0"},
+    {"id": "C6", "tema": "Saúde da pessoa idosa", "peso_oficial": 1, "cobertura": "nao_coberto", "proxima_entrega": "especificar_apos_C2"},
+    {"id": "C7", "tema": "Saúde da mulher e prevenção do câncer", "peso_oficial": 2, "cobertura": "documental", "proxima_entrega": "homologacao_P0"}
+  ]
+}
