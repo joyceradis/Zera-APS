@@ -9,6 +9,9 @@ C3/C4/C5/C7, 25 regras, seleção de condições, busca global, tabela compacta,
 
 Para consultar resultados municipais, metas da PAS e contratos, acesse o [painel de gestão do AuditorES](https://joyceradis.github.io/AuditorES/). As portarias de ressarcimento ficam em [Financiamento federal](https://joyceradis.github.io/AuditorES/#financiamento-federal).
 
+## Prioridades 2027
+A [matriz de planejamento APS 2027](docs/PLANEJAMENTO-APS-2027.md) alinha o roadmap à Portaria GM/MS 10.994/2026 e aos pesos oficiais da NT 8/2026, sem modificar recomendações clínicas ou gerar apuração. A cobertura documental atual corresponde a 6/10 do peso nominal da qualidade eSF/eAP, não ao desempenho. C2 (desenvolvimento infantil, peso 2) é a primeira lacuna a especificar após os gates P0; C1 e C6 vêm depois. A [base de planejamento](data/planejamento-aps-2027.json) é separada da base clínica e não é carregada pelo modo consulta.
+
 ## Estrutura
 | Arquivo | Função |
 |---|---|
