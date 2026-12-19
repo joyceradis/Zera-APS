@@ -16,6 +16,20 @@ ids = [r["id"] for c in base["cards"] for r in c["rules"]]
 assert ids and len(set(ids)) == len(ids), "Duplicate rule IDs"
 print(f"OK: {len(ids)} unique rules, identical JSON and JS")
 
+# Planejamento de produto: manter pesos e cobertura documental separados das regras.
+plan = json.loads(read("data/planejamento-aps-2027.json"))
+rows = plan["indicadores"]
+weights = {row["id"]: row["peso_oficial"] for row in rows}
+assert len(rows) == len(weights) == 7, "Duplicate or missing planning indicator"
+assert weights == {"C1": 1, "C2": 2, "C3": 2, "C4": 1, "C5": 1, "C6": 1, "C7": 2}, "Review official weights against NT 8/2026 before changes"
+assert sum(weights.values()) == 10
+assert all(row["cobertura"] in {"documental", "nao_coberto"} for row in rows)
+covered = {rule_id.split("-", 1)[0] for rule_id in ids}
+assert covered == {row["id"] for row in rows if row["cobertura"] == "documental"}, "Update planning coverage with clinical base changes"
+coverage_weight = sum(weights[code] for code in covered)
+print(f"OK: planning matrix; documentary coverage {coverage_weight}/10 nominal weight, not measured performance")
+
+
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
