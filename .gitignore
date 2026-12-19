@@ -1,0 +1,18 @@
+# Saídas locais geradas e dependências (não são fontes).
+/review/
+/test-results/
+/playwright-report/
+/.venv/
+/node_modules/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Configuração local; exemplos intencionais continuam versionáveis.
+.env
+.env.local
+.env.*.local
+
+# Não guardar material confidencial nem dados de pacientes neste checkout.
+# .gitignore não protege informações já versionadas, logs, PRs ou branches públicas.
+# Conferir o diff antes de cada commit; nunca publicar segredos ou dados reais.

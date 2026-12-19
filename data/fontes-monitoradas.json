@@ -1,0 +1,67 @@
+{
+  "versao": "1.0.0",
+  "escopo": "Monitoramento técnico de disponibilidade e integridade de documentos oficiais. Não é validação de vigência, homologação clínica, interpretação jurídica ou apuração de indicadores.",
+  "origem_hashes": "docs/REVISAO-FONTES-2026-11-02.md, seção Integridade dos documentos consultados; SHA-256 registrados em 2026-11-02, sem recálculo ou confirmação automática.",
+  "fontes": [
+    {
+      "id": "C3",
+      "tipo": "pdf",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/publicacoes/fichas-tecnicas/equipe-de-atencao-primaria-e-saude-da-familia/nota-metodologica-c3-cuidado-na-gestacao-e-puerperio/@@download/file",
+      "sha256": "1f6a57eeb9832e7bd0af6bde9c8339950dce88d3af552cc2318d1618f8dd4ccd",
+      "data_baseline": "2026-11-02"
+    },
+    {
+      "id": "C4",
+      "tipo": "pdf",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/publicacoes/fichas-tecnicas/equipe-de-atencao-primaria-e-saude-da-familia/nota-metodologica-c4-cuidado-da-pessoa-com-diabetes/@@download/file",
+      "sha256": "fa9a8abbdab8623b9d776d6b730c1bdf7e1e01925205cd1bfb2973c5352e4ddc",
+      "data_baseline": "2026-11-02"
+    },
+    {
+      "id": "C5",
+      "tipo": "pdf",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/publicacoes/fichas-tecnicas/equipe-de-atencao-primaria-e-saude-da-familia/nota-metodologica-c5-cuidado-da-pessoa-com-hipertensao/@@download/file",
+      "sha256": "0c5ef0ad7dfaa68245b7f8244d8026c0d48814b1cd02da79111c2c023ba64804",
+      "data_baseline": "2026-11-02"
+    },
+    {
+      "id": "C7",
+      "tipo": "pdf",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/publicacoes/fichas-tecnicas/equipe-de-atencao-primaria-e-saude-da-familia/nota-metodologica-c7-cuidado-da-mulher-na-prevencao-do-cancer/@@download/file",
+      "sha256": "78687310444b370d25933266458f5a24cb54c30999dd2203ddb2d8e110f633c7",
+      "data_baseline": "2026-11-02"
+    },
+    {
+      "id": "NT8-2026",
+      "tipo": "pdf",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-8-2026-deaps-saps-ms.pdf",
+      "sha256": "7d4ccc95b776608cb356c073e57126f73dbab27b449ddf0bac9dfaf5c36917b0",
+      "data_baseline": "2026-11-02"
+    },
+    {
+      "id": "FICHAS-OFICIAIS",
+      "tipo": "html",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/publicacoes/fichas-tecnicas/equipe-de-atencao-primaria-e-saude-da-familia"
+    },
+    {
+      "id": "GUIA-PEC",
+      "tipo": "html",
+      "url": "https://sisaps.saude.gov.br/sistemas/esusaps/docs/guias-preenchimento%20Atual/equipeaps/"
+    },
+    {
+      "id": "PORTARIA3493-2024",
+      "tipo": "html",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+    },
+    {
+      "id": "PORTARIA7799-2025",
+      "tipo": "html",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt7799_21_08_2025.html"
+    },
+    {
+      "id": "PORTARIA10994-2026",
+      "tipo": "html",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10994_14_05_2026.html"
+    }
+  ]
+}

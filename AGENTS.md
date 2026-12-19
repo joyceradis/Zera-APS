@@ -1,20 +1,7 @@
-# AGENTS.md — regras de trabalho no Zera APS
 
-## Produto
-Zera APS é referência operacional do e-SUS APS PEC. A página comercial está em index.html; o modo de consulta em consulta.html. Preserve a separação. Não invente funcionalidades, indicadores cumpridos ou integrações.
+## Governança e publicação
+Leia também docs/GOVERNANCA.md, docs/DECISOES.md, CONTRIBUTING.md e SECURITY.md. O repositório, histórico, branches, issues, PRs e artefatos são públicos; nunca publicar ideias proprietárias não divulgadas, estratégia comercial reservada, dados pessoais sensíveis, credenciais ou dados clínicos. Este checkout não é ambiente privado. Não modificar licença, visibilidade, hosting ou permissões sem autorização específica.
 
-## UX
-Priorize uma tela compacta, posições estáveis, navegação por teclado, busca rápida, contraste e fonte legível. Não adicionar cards, gradientes, animações, expansão obrigatória, modais de rotina ou dashboards assistenciais. Tema Sistema/Claro/Escuro. Não aumentar cliques para obter uma informação.
+Mantenha dados e código do AuditorES separados: somente referências cruzadas públicas, nenhuma importação de dados/implementação de apuração municipal. A matriz data/planejamento-aps-2027.json registra pesos oficiais e cobertura documental; não é fonte clínica, nunca ordenar atendimento por peso. C2/C1/C6 aguardam gates P0 e revisão clínica. Não confundir hipótese, revisão documental, teste sintético, validação local e homologação humana. Nenhuma automação altera regras clínicas, baselines de vigia, libera módulos, declara vigência ou faz auto-merge. Alerta normativo exige verificação humana; não alterar data de revisão clínica por rodar vigia ou CI.
 
-## Dados e segurança
-Fonte clínica canônica: data/regras-aps-2026.json. Gerar data/regras.js via python tools/gerar-base.py. Alterar regra apenas com fonte oficial, versão e revisão registrada; preservar critérios e papéis profissionais. Sem dados de pacientes em arquivos, issues, testes, storage ou logs. Não automatizar acesso ao PEC, nem lançar registros em nome de terceiros. O browser armazena somente preferência visual. Sem credenciais, segredos, custos ou serviços externos novos sem autorização.
-
-## Antes de alterar
-Leia README.md, docs/ROADMAP.md, docs/REVISAO-FONTES-2026-11-02.md e tests/QA.md. Confirme branch, issue e escopo. A branch histórica do piloto não deve ser mesclada integralmente na main.
-
-## Entrega
-Trabalhe em branch de tarefa; PR pequeno; não refatore sem necessidade. Execute:
-- python tests/test_integrity.py
-- node --check app.js && node --check theme.js
-- python tests/test_ui.py (Playwright 1.56 e Chromium)
-Relate testes de fato executados, falhas, limites, comparação de cliques quando aplicável e mudanças de regra. Um deploy não é homologação clínica. Não declare sucesso sem evidência. Em caso de falha, interrompa promoção e proponha correção/rollback.
+O roteiro de tarefas é docs/ROADMAP.md + issues. Triagem/tópicos públicos em #17; decisões públicas em docs/DECISOES.md; nada reservado nesses canais. Revise o diff e evidências antes da promoção. Além das verificações acima, execute `python tests/test_normative_watch.py`, `python tests/test_governance.py` e `node --check data/regras.js`. Em CI use runner padrão gratuito de repositório público, read-only e sem segredos; não contratar ou mover a execução para repositório privado ou serviço pago.
